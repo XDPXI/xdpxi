@@ -4,7 +4,7 @@ import Title from "~/components/Title";
 import Content from "~/components/Content";
 import Section from "~/components/Section";
 
-export default function OpenModV4() {
+export default function OpenMCV4() {
   return (
     <>
       <Header>XD's Open MC License v4</Header>
