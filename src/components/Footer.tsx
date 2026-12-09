@@ -19,7 +19,13 @@ export default function Footer() {
             <Link href="/legal/open-mc-v3">XD's Open MC License v3</Link>
           </li>
           <li>
+            <Link href="/legal/open-mod-v4">XD's Open MC License v4</Link>
+          </li>
+          <li>
             <Link href="/legal/closed-mc-v1">XD's Closed MC License v1</Link>
+          </li>
+          <li>
+            <Link href="/legal/closed-mod-v2">XD's Closed MC License v2</Link>
           </li>
           <li>
             <Link href="/legal/xdac-terms-of-service">
@@ -301,9 +307,21 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/legal/open-mc-v4">
+                  <i aria-hidden="true" className="fa-solid fa-book"></i> XD's
+                  Open MC License v4
+                </Link>
+              </li>
+              <li>
                 <Link href="/legal/closed-mc-v1">
                   <i aria-hidden="true" className="fa-solid fa-book"></i> XD's
                   Closed MC License v1
+                </Link>
+              </li>
+              <li>
+                <Link href="/legal/closed-mc-v2">
+                  <i aria-hidden="true" className="fa-solid fa-book"></i> XD's
+                  Closed MC License v2
                 </Link>
               </li>
               <li>
