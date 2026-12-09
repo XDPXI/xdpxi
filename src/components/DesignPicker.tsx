@@ -4,6 +4,8 @@ type Design = "old" | "modern";
 
 const KEY = "xdpxi-design";
 export const CHOOSE_EVENT = "xdpxi:choose-design";
+// Set to true to bring back the design picker and the old design.
+export const DESIGN_PICKER_ENABLED = false;
 
 function applyDesign(design: Design) {
   document.documentElement.setAttribute("data-design", design);
@@ -26,6 +28,10 @@ export default function DesignPicker() {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
+    if (!DESIGN_PICKER_ENABLED) {
+      applyDesign("modern");
+      return;
+    }
     const current = saved();
     if (!current) {
       setOpen(true);
@@ -35,7 +41,7 @@ export default function DesignPicker() {
     return () => window.removeEventListener(CHOOSE_EVENT, reopen);
   }, []);
 
-  if (!open) return null;
+  if (!DESIGN_PICKER_ENABLED || !open) return null;
 
   const choose = (design: Design) => {
     try {

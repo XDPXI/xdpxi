@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { CHOOSE_EVENT } from "~/components/DesignPicker";
+import { CHOOSE_EVENT, DESIGN_PICKER_ENABLED } from "~/components/DesignPicker";
 
 export default function Footer() {
   return (
@@ -78,12 +78,14 @@ export default function Footer() {
             className="heart-icon"
           />{" "}
           by XDPXI! <a href="#top">[back to top]</a>{" "}
-          <a
-            href="#top"
-            onClick={() => window.dispatchEvent(new Event(CHOOSE_EVENT))}
-          >
-            [change design]
-          </a>
+          {DESIGN_PICKER_ENABLED && (
+            <a
+              href="#top"
+              onClick={() => window.dispatchEvent(new Event(CHOOSE_EVENT))}
+            >
+              [change design]
+            </a>
+          )}
         </p>
       </div>
     </footer>
@@ -385,12 +387,14 @@ export default function Footer() {
             Made with{" "}
             <i aria-hidden="true" className="fa-solid fa-heart heart-icon"></i>{" "}
             by XDPXI!{" "}
-            <a
-              href="#top"
-              onClick={() => window.dispatchEvent(new Event(CHOOSE_EVENT))}
-            >
-              Change design
-            </a>
+            {DESIGN_PICKER_ENABLED && (
+              <a
+                href="#top"
+                onClick={() => window.dispatchEvent(new Event(CHOOSE_EVENT))}
+              >
+                Change design
+              </a>
+            )}
           </p>
         </div>
       </div>
