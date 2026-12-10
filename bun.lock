@@ -5,7 +5,7 @@
     "": {
       "name": "xdpxi",
       "dependencies": {
-        "@databuddy/sdk": "^3.7.1",
+        "@databuddy/sdk": "^3.10.1",
         "@marsidev/react-turnstile": "^1.6.3",
         "next": "^16.4.6",
         "react": "^19.3.1",
@@ -20,7 +20,7 @@
     },
   },
   "packages": {
-    "@databuddy/sdk": ["@databuddy/sdk@3.7.1", "", { "peerDependencies": { "react": ">=18", "vue": ">=3.5" }, "optionalPeers": ["react", "vue"] }, "sha512-WPdzCQY7ydNhfAkvPTNx54xrNnmdpEJa9OBA8sq3CX+X6RpTDD31lJ7A6XfFgSQtypJpZxNLRviXtYp/gepnxw=="],
+    "@databuddy/sdk": ["@databuddy/sdk@3.10.1", "", { "peerDependencies": { "next": ">=13", "react": ">=18", "vue": ">=3.5" }, "optionalPeers": ["next", "react", "vue"], "bin": { "databuddy": "dist/sourcemaps/bin.mjs" } }, "sha512-OmuCaW87in5Ca+LzlDE20/Yd2xaC5MUhy8MWBD7/fUbGjsqngesS6XHdTVeqQ6/jdTrMz0T8rlYIxeeLySm1Mw=="],
 
     "@emnapi/runtime": ["@emnapi/runtime@1.11.3", "", { "dependencies": { "tslib": "^2.4.0" } }, "sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA=="],
 
